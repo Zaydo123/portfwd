@@ -7,13 +7,13 @@ Built with [Bubble Tea](https://github.com/charmbracelet/bubbletea).
 ## Install
 
 ```bash
-go install github.com/anomalyco/portfwd@latest
+go install github.com/Zaydo123/portfwd@latest
 ```
 
 Or build from source:
 
 ```bash
-git clone https://github.com/anomalyco/portfwd.git
+git clone https://github.com/Zaydo123/portfwd.git
 cd portfwd
 go build -o portfwd .
 ```
