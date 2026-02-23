@@ -1,0 +1,17 @@
+# Binary
+portfwd
+portfwd.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Config (contains credentials/hosts)
+config.json
